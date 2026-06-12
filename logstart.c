@@ -78,6 +78,11 @@ char *getStrPid() {
 
 int main(int argc, char* argv[]) {
 
+  if (argc < 2) {
+        printf("Usage: %s <program_to_run> [arguments...]\n", argv[0]);
+        return EXIT_FAILURE;
+  }
+
   char *path = getpath();
   if (path == NULL) {
     printf("failed passing path pointer");
