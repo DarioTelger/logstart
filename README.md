@@ -1,4 +1,4 @@
-#Usage
+# Usage
 ```bash
 gcc logstart.c -o logstart
 
